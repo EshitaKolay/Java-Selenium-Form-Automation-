@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        #heading {
+            color: #222;
+            margin-top: 20px;
+        }
+
+        .box {
+            display: inline-block;
+            background-color: #ffffff;
+            border: 1px solid black;
+            border-radius: 8px;
+            padding: 24px 32px;
+            margin-top: 20px;
+            text-align: left;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .box b {
+            display: inline-block;
+            width: 90px;
+            color: #333;
+        }
+
+        .box input {
+            padding: 8px 10px;
+            width: 200px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .box input:focus {
+            outline: none;
+            border-color: #4f46e5;
+        }
+
+        #sub-btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: #4f46e5;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        #sub-btn:hover {
+            background-color: #4338ca;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading">Demo Registration Form</h1>
+    <form class="box">
+        <b>Name:</b><input type="text" id="name" placeholder="Enter Name" name="name" required>
+        <br><br>
+        <b>Email-Id:</b><input type="text" id="email" placeholder="Enter Email id" name="email" required>
+        <br><br>
+        <b>Password:</b><input type="password" id="pass" placeholder="Enter password" name="password" required>
+        <br><br>
+        <button type="submit" id="sub-btn" name="sub-btn">Submit</button>
+    </form>
+</body>
+</html>
